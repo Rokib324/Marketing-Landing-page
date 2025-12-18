@@ -1,4 +1,5 @@
 import { Logo } from '@/components/logo'
+import Image from 'next/image'
 import Link from 'next/link'
 
 const links = [
@@ -8,7 +9,7 @@ const links = [
     },
     {
         title: 'Content',
-        href: '#contents',
+        href: '#contentsection',
     },
     {
         title: 'Pricing',
@@ -31,8 +32,14 @@ export default function FooterSection({id}: {id?: string}) {
                 <Link
                     href="/"
                     aria-label="go home"
-                    className="mx-auto block size-fit">
-                    <Logo />
+                    className="mx-auto size-fit flex items-center space-x-2">
+                    <Image
+                                                        src="/logo.png"
+                                                        alt="Logo"
+                                                        width={32}
+                                                        height={32}
+                                                    />
+                                                    <span className="font-bold text-lg">Landing Page</span>
                 </Link>
 
                 <div className="my-8 flex flex-wrap justify-center gap-6 text-sm">
@@ -154,7 +161,7 @@ export default function FooterSection({id}: {id?: string}) {
                         </svg>
                     </Link>
                 </div>
-                <span className="text-muted-foreground block text-center text-sm"> © {new Date().getFullYear()} Tailark, All rights reserved</span>
+                <span className="text-muted-foreground block text-center text-sm"> © {new Date().getFullYear()} By Rokib, All rights reserved</span>
             </div>
         </footer>
     )

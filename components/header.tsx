@@ -5,6 +5,7 @@ import { Menu, X } from 'lucide-react'
 import { Button } from '@/components/ui/button'
 import React from 'react'
 import { ModeToggle } from './mode-toggle'
+import Image from 'next/image'
 
 const menuItems = [
     { name: 'Features', href: '#features' },
@@ -27,7 +28,13 @@ export const HeroHeader = () => {
                                 href="/"
                                 aria-label="home"
                                 className="flex items-center space-x-2">
-                                <Logo />
+                                <Image
+                                    src="/logo.png"
+                                    alt="Logo"
+                                    width={32}
+                                    height={32}
+                                />
+                                <span className="font-bold text-lg">Landing Page</span>
                             </Link>
 
                             <button
